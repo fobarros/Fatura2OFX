@@ -39,6 +39,7 @@ namespace Core
                 ["PETLOVE SAUD"] = "PETLOVE",
                 ["EVO"] = "Beezy Pet",
                 ["AMAZONMKTPLC"] = "Amazon",
+                ["ANTHROPIC"] = "ANTHROPIC",
             };
 
         // Descrição começa com (case-insensitive) -> nome amigável.
@@ -51,6 +52,13 @@ namespace Core
             ("PAGUE MENOS", "PAGUE MENOS"),
             ("SIXT", "Sixt"),
             ("MICROSOFT", "Microsoft"),
+            ("TOTAL PAS", "TOTALPAS"),
+            ("KALUNGA", "Kalunga"),
+            ("SHOP ARICANDUVA", "Shopping Aricanduva"),
+            ("DROGASIL", "Drograsil"),
+            ("PG *NP FARMA", "NP Farma"),
+            ("PAYPAL *LINKEDIN", "LinkedInn"),
+            ("ANUIDADE", "Anuidade"),
         };
 
         /// <summary>
